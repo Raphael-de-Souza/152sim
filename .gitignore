@@ -1,0 +1,41 @@
+# Build outputs
+build/
+build-*/
+*.o
+*.a
+*.elf
+*.uf2
+*.exe
+*.dll
+
+# Coverage
+*.gcno
+*.gcda
+*.gcov
+coverage/
+coverage.info
+coverage_filtered.info
+coverage_html/
+
+# IDE / Editor
+.vscode/*.log
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Doxygen / Docs
+docs/api/
+site/
+
+# Environment
+.env
+*.local
+
+# Python (for tooling scripts)
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
