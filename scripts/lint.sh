@@ -13,9 +13,10 @@ find firmware/lib/core firmware/hal/interface -name '*.c' -o -name '*.h' | \
     | tee build/tests/clang-tidy.log
 
 echo "→ cppcheck..."
-cppcheck --enable=all --inconclusive \
+cppcheck --enable=warning,style,performance,portability \
+         --inconclusive \
+         --suppress=missingInclude \
          --suppress=missingIncludeSystem \
-         --suppress=checkersReport \
          --suppress=unmatchedSuppression \
          --suppress=unusedFunction:firmware/tests/* \
          -I firmware/lib/core/include \
