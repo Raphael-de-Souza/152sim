@@ -18,5 +18,5 @@ commands expected to succeed after a fresh flash, plus the soak procedure
 for long-run regression.
 
 The Core library's TDD coverage (host) and HAL coverage are documented in
-[03-build-and-test.md](../03-build-and-test.md). Architecture-level firmware
-discussion lives in [01-architecture.md](../01-architecture.md).
+[build-and-test.md](../build-and-test.md). Architecture-level firmware
+discussion lives in [architecture.md](../architecture.md).

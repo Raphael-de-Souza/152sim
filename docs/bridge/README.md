@@ -11,8 +11,8 @@ docs/bridge/
 └── acceptance-test.md   (M4) end-to-end MSFS↔OLED acceptance procedure
 ```
 
-Bridge **architecture** is in [01-architecture.md](../01-architecture.md).
-Bridge **build instructions** are in [03-build-and-test.md](../03-build-and-test.md).
+Bridge **architecture** is in [architecture.md](../architecture.md).
+Bridge **build instructions** are in [build-and-test.md](../build-and-test.md).
 Bridge **configuration schema** lives in `bridge/config/cessna152.json` and
 is documented by `bridge/include/bridge/config_loader.h`.
 

@@ -37,11 +37,11 @@ running MSFS 2024 + SimConnect + Bridge (C) + Air Manager → 4 monitors
 
 ## Where to go next
 
-- New here? → [Getting started](02-getting-started.md)
-- Architecture? → [Architecture](01-architecture.md)
-- Build & test? → [Build and test](03-build-and-test.md)
+- New here? → [Getting started](getting-started.md)
+- Architecture? → [Architecture](architecture.md)
+- Build & test? → [Build and test](build-and-test.md)
 - Hardware decisions? → [ADRs](adrs/)
-- Stuck? → [Troubleshooting](08-troubleshooting.md)
+- Stuck? → [Troubleshooting](troubleshooting.md)
 
 ## Status
 
