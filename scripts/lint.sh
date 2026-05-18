@@ -13,7 +13,14 @@ find firmware/lib/core firmware/hal/interface -name '*.c' -o -name '*.h' | \
     | tee build/tests/clang-tidy.log
 
 echo "→ cppcheck..."
-cppcheck --enable=all --inconclusive --suppress=missingIncludeSystem \
-         --error-exitcode=1 firmware/lib/core 2>&1 | tee build/tests/cppcheck.log
+cppcheck --enable=all --inconclusive \
+         --suppress=missingIncludeSystem \
+         --suppress=checkersReport \
+         --suppress=unmatchedSuppression \
+         -I firmware/lib/core/include \
+         -I firmware/hal/interface/include \
+         --error-exitcode=1 \
+         firmware/lib/core firmware/hal/interface firmware/tests \
+         2>&1 | tee build/tests/cppcheck.log
 
 echo "✓ Lint clean."
