@@ -29,6 +29,9 @@ coverage_html/
 docs/api/
 site/
 
+# Local planning artefacts (specs/plans authored via superpowers workflow)
+docs/superpowers/
+
 # Environment
 .env
 *.local
