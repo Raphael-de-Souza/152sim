@@ -24,6 +24,7 @@ if(BUILD_TARGET STREQUAL "tests")
     endif()
 
     enable_testing()
+    include(${CMAKE_SOURCE_DIR}/cmake/coverage.cmake)
     add_subdirectory(third_party/unity)
     add_subdirectory(firmware/lib/core)
     add_subdirectory(firmware/tests/unit)
