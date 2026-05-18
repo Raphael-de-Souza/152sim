@@ -61,7 +61,7 @@ xdg-open build/tests/coverage_html/index.html
 
 Filter rules exclude `third_party/`, `tests/`, and HAL mocks from the
 denominator. The CI threshold is **≥95% line coverage on Core**; the
-`host-tests` job fails the PR otherwise. See [ADR-0008](10-adrs/0008-coverage-threshold-95.md).
+`host-tests` job fails the PR otherwise. See [ADR-0008](adrs/0008-coverage-threshold-95.md).
 
 ## Static analysis
 

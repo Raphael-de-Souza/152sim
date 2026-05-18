@@ -104,4 +104,4 @@ the Pico 1 OLEDs within 100 ms.
 - [Build & Test](03-build-and-test.md) — build matrix, coverage, lint, CI.
 - [Architecture](01-architecture.md) — the layered design.
 - [Troubleshooting](08-troubleshooting.md) — common issues.
-- [ADRs](10-adrs/) — the decisions behind the design.
+- [ADRs](adrs/) — the decisions behind the design.

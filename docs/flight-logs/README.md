@@ -8,7 +8,7 @@ Acceptance-flight artefacts captured during and after Milestone 7
 Each flight gets its own dated subdirectory:
 
 ```
-docs/09-flight-logs/
+docs/flight-logs/
 └── firstflight-YYYY-MM-DD/
     ├── notes.md                 phase-by-phase pass/fail + measurements
     ├── bridge-firstflight.log   bridge debug log captured during the flight

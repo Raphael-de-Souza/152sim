@@ -5,7 +5,7 @@ Per-Pico firmware notes: smoke-test procedures, soak tests, debugging aids.
 ## Layout
 
 ```
-docs/05-firmware/
+docs/firmware/
 ├── README.md            (this file)
 ├── pico-smoke-test.md   (M2) generic post-flash smoke for all 3 boards
 ├── pico-1-smoke-test.md (M3) Pico 1 specific test + 30-min CDC soak

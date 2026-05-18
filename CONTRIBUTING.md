@@ -4,7 +4,7 @@
 
 1. Fork the repository (or branch within the repo if you have write access)
 2. Run `./scripts/setup.sh` to initialize submodules and verify tools
-3. Make changes — follow TDD discipline (see [ADR-0008](docs/10-adrs/0008-coverage-threshold-95.md)) on Core modules
+3. Make changes — follow TDD discipline (see [ADR-0008](docs/adrs/0008-coverage-threshold-95.md)) on Core modules
 4. Run `./scripts/test.sh` — all tests must pass; Core coverage ≥95%
 5. Run `./scripts/lint.sh` — no warnings
 6. Commit using [Conventional Commits](https://www.conventionalcommits.org/):
@@ -27,7 +27,7 @@
 
 ## Architecture decisions
 
-Material decisions get an ADR in `docs/10-adrs/`. Use the next sequential
+Material decisions get an ADR in `docs/adrs/`. Use the next sequential
 number; ADRs are immutable once accepted (supersede instead of editing).
 
 ## License

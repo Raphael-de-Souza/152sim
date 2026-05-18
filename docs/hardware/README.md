@@ -6,7 +6,7 @@ HID inventories, photos.
 ## Layout
 
 ```
-docs/04-hardware/
+docs/hardware/
 ├── README.md                    (this file)
 ├── bom.md                       (M6) bill of materials
 ├── pico-1-radio-pinout.md       (M3) Pico 1 GPIO/I²C assignments

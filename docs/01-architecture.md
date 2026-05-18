@@ -90,7 +90,7 @@ Commands: `SET_COM1_ACTIVE`, `SET_COM1_STANDBY`, `SET_COM2_*`,
 
 ## Cross-references
 
-- [ADR-0001](10-adrs/0001-language-c11.md) — Why C11/C17 (not C++).
-- [ADR-0002](10-adrs/0002-hardware-topology-3-picos.md) — Why 3 Picos.
-- [ADR-0006](10-adrs/0006-test-framework-unity-cmock-cmake.md) — Test stack.
-- [ADR-0008](10-adrs/0008-coverage-threshold-95.md) — Coverage threshold.
+- [ADR-0001](adrs/0001-language-c11.md) — Why C11/C17 (not C++).
+- [ADR-0002](adrs/0002-hardware-topology-3-picos.md) — Why 3 Picos.
+- [ADR-0006](adrs/0006-test-framework-unity-cmock-cmake.md) — Test stack.
+- [ADR-0008](adrs/0008-coverage-threshold-95.md) — Coverage threshold.

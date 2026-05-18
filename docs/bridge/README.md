@@ -6,7 +6,7 @@ deployment notes, debug-log interpretation.
 ## Layout
 
 ```
-docs/06-bridge/
+docs/bridge/
 ├── README.md            (this file)
 └── acceptance-test.md   (M4) end-to-end MSFS↔OLED acceptance procedure
 ```

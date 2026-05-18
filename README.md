@@ -8,7 +8,7 @@
 
 🚧 Under construction — Milestone 0 (Tooling & Infrastructure).
 
-Architecture decisions are captured in [ADRs](docs/10-adrs/).
+Architecture decisions are captured in [ADRs](docs/adrs/).
 
 ## Quick start
 
