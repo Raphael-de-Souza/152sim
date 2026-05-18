@@ -1,0 +1,79 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  host-tests:
+    name: Host tests + coverage
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential cmake lcov clang-tidy cppcheck
+
+      - name: Configure
+        run: cmake -B build/tests -DBUILD_TARGET=tests -DCMAKE_BUILD_TYPE=Debug
+
+      - name: Build
+        run: cmake --build build/tests
+
+      - name: Test
+        run: ctest --test-dir build/tests --output-on-failure
+
+      - name: Coverage
+        run: |
+          cmake --build build/tests --target coverage
+          coverage=$(lcov --summary build/tests/coverage_filtered.info 2>&1 \
+                       | grep -oP 'lines.*?:\s+\K[0-9.]+' | head -1)
+          echo "Line coverage: $coverage%"
+          # Milestone 0 baseline — coverage threshold is enforced from Milestone 1 onward.
+          # For now, just record the number.
+
+      - name: Upload coverage HTML
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-html
+          path: build/tests/coverage_html/
+
+  static-analysis:
+    name: Static analysis (clang-tidy + cppcheck)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential cmake clang-tidy cppcheck
+
+      - name: Run lint script
+        run: |
+          chmod +x scripts/lint.sh
+          ./scripts/lint.sh
+
+  format-check:
+    name: clang-format check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install clang-format
+        run: sudo apt-get install -y clang-format
+
+      - name: Check formatting
+        run: |
+          files=$(find firmware bridge -name '*.c' -o -name '*.h' 2>/dev/null)
+          if [ -n "$files" ]; then
+              echo "$files" | xargs clang-format --dry-run --Werror
+          fi
