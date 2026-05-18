@@ -17,6 +17,7 @@ cppcheck --enable=all --inconclusive \
          --suppress=missingIncludeSystem \
          --suppress=checkersReport \
          --suppress=unmatchedSuppression \
+         --suppress=unusedFunction:firmware/tests/* \
          -I firmware/lib/core/include \
          -I firmware/hal/interface/include \
          --error-exitcode=1 \
